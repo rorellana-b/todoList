@@ -1,7 +1,9 @@
+import "./TodoCounter.css";
+
 function TodoCounter({ completado, total }) {
   return (
-    <h1>
-      Haz completado {completado} de {total} TODOS
+    <h1 className="TodoCounter">
+      Haz completado <span>{completado}</span> de <span>{total}</span> TODOS
     </h1>
   );
 }

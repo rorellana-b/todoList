@@ -1,4 +1,3 @@
-import "./App.css";
 import { TodoCounter } from "./TodoCounter";
 import { TodoSearch } from "./TodoSearch";
 import { TodoList } from "./TodoList";
@@ -9,7 +8,7 @@ const defaultTodos = [
   { text: "Cortar cebollar", completed: true },
   { text: "pintar la Casa", completed: false },
   { text: "ir de pesca", completed: false },
-  { text: "ir de pesca", completed: false },
+  { text: "ir de pescar", completed: false },
 ];
 function App() {
   return (
